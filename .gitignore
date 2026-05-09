@@ -1,0 +1,33 @@
+# Snowflake credentials — never commit these
+.snowsql/
+snowsql_config
+*.p8
+*.pem
+*.key
+snowflake_credentials.json
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp / logs
+*.log
+tmp/
+temp/
+
+# Sample media (can be large — link to Pexels/Coverr instead)
+sample_videos/
+sample_audio/
+*.mp4
+*.mp3
+*.mov
+*.wav
